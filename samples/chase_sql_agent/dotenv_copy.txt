@@ -1,0 +1,5 @@
+BIRD_DATABASES_PATH="/usr/local/google/home/pourreza/Projects/RECAP/data/dev/dev_databases"
+PICKER_ENDPOINT="projects/613565144741/locations/us-central1/endpoints/7618015791069265920"
+
+GCP_PROJECT='sercan-v1'
+GCP_REGION='us-central1'

@@ -1,0 +1,2 @@
+langchain-community
+llama-index-readers-file

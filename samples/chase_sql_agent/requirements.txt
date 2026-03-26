@@ -1,0 +1,13 @@
+datasketch==1.6.5
+filelock==3.16.1
+func_timeout==4.3.5
+langchain_google_vertexai==2.0.10
+langchain_core==0.3.24
+numpy==1.26.4
+pandas==2.2.2
+pathos==0.3.3
+protobuf==5.28.3
+python-dotenv==1.0.1
+sqlglot==25.1.0
+sqlvalidator==0.0.20
+tqdm==4.66.5
